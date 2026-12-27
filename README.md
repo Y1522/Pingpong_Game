@@ -1,53 +1,57 @@
-# PingPong Game
+<a id="top"></a>
 
-A minimal HTML5 canvas Ping Pong game that runs in any modern browser and scales to phones, tablets, laptops, and desktops.
+<div align="center">
 
-### Features
-- Responsive full-viewport canvas (auto-resizes on window/orientation changes)
-- Touch controls on mobile (drag to move the left paddle)
-- Mouse controls on desktop (move mouse to control the left paddle)
-- Simple AI for the right paddle
-- Score display and classic dotted net
-- 60 FPS game loop
+<img src="./assets/readme/banner.svg" alt="Ping Pong Game Banner" width="100%" />
 
-### Quick Start
-- Double-click `index.html` to open it in your browser; or
-- Serve locally (recommended for consistent sizing and input):
+<br/>
 
-```bash
-# Python 3
-python -m http.server 8080
-# then visit: http://localhost:8080
-```
+<p>
+  <a href="https://pingpong-game-gules.vercel.app"><img src="./assets/readme/badges/live.svg" alt="Live Demo" /></a>
+  <img src="./assets/readme/badges/game.svg" alt="60 FPS vs AI" />
+  <img src="./assets/readme/badges/js.svg" alt="HTML CSS JS" />
+</p>
 
-```bash
-# Node.js
-npx serve -l 8080
-# then visit: http://localhost:8080
-```
+<p>
+  <a href="#features"><b>Features</b></a> ·
+  <a href="#controls"><b>Controls</b></a> ·
+  <a href="#customize"><b>Customize</b></a> ·
+  <a href="#quick-start"><b>Play Locally</b></a>
+</p>
 
-### Controls
-- Desktop: Move your mouse up/down anywhere over the canvas to control the left paddle.
-- Mobile/Touch: Drag your finger up/down anywhere on the screen to control the left paddle.
+<img src="./assets/readme/divider.svg" alt="" width="100%" />
 
-The computer controls the right paddle. A point is scored when the ball passes a paddle.
+</div>
 
-### Project Structure
-```
-GAME 1/
-  index.html   # Page markup and canvas element
-  style.css    # Fullscreen layout and touch behavior
-  main.js      # Game logic, rendering, input, and resizing
-```
+## ✨ Overview
 
-### How it Works (brief)
-- The canvas matches the window size and updates on `resize`/`orientationchange`.
-- Mouse and touch events update the user paddle; default gestures on the canvas are disabled for smooth control.
-- The ball bounces off top/bottom walls and its angle changes based on where it hits a paddle.
-- Scores are drawn to the canvas; the right paddle follows the ball with smoothing.
+A snappy, responsive **HTML5 Canvas Ping Pong** game running at **60 FPS** on phones, tablets, laptops, and desktops. Control the left paddle with mouse or touch and rally against the right-side computer AI paddle with angle-based rebound physics.
 
-### Customize Gameplay
-Tweak these constants near the top of `main.js`:
+<a id="features"></a>
+
+## 🎮 Features
+
+- **Full-viewport responsive canvas** (auto-resizes on `resize` / `orientationchange`)
+- **Smooth AI opponent** tracking ball motion with adjustable difficulty factor
+- **Dynamic bounce angles** based on paddle impact point + escalating ball speed
+- **Touch-ready mobile play** with disabled accidental scroll/zoom gestures
+- **Classic dotted net &amp; live canvas scoreboard**
+
+<a id="controls"></a>
+
+## 🕹️ Controls
+
+- **Desktop:** Move your mouse up/down anywhere over the canvas to steer the left paddle.
+- **Mobile / Touch:** Drag your finger vertically anywhere on the screen.
+
+<a id="customize"></a>
+
+## ⚙️ Customize Gameplay (`main.js`)
+
+<details>
+<summary><b>Click to view tweakable physics &amp; AI constants</b></summary>
+<br/>
+
 ```js
 const paddleWidth = 18,
       paddleHeight = 120,
@@ -55,12 +59,37 @@ const paddleWidth = 18,
       ballRadius = 12,
       initialBallSpeed = 16,
       maxBallSpeed = 50;
-```
-Adjust the AI follow factor inside `update()` (lower = easier, higher = harder):
-```js
+
+// AI tracking speed inside update() — lower = easier, higher = harder
 com.y += (ball.y - (com.y + com.height / 2)) * 0.1;
 ```
 
-### Notes
-- The page disables scroll/zoom gestures on the canvas to avoid accidental page movements while playing.
-- If the canvas does not fully fit on mobile after rotating, reload the page so it re-measures the viewport.
+</details>
+
+<a id="quick-start"></a>
+
+## 🚀 Play Locally
+
+```bash
+git clone https://github.com/Y1522/Pingpong_Game.git
+cd Pingpong_Game
+
+python -m http.server 8080
+# Open http://localhost:8080
+```
+
+## 📁 Repository Structure
+
+```text
+Pingpong_Game/
+├── index.html   # Page markup & canvas element
+├── style.css    # Fullscreen layout & touch handling
+├── main.js      # 60 FPS loop, physics, input & AI paddle
+└── README.md
+```
+
+<img src="./assets/readme/divider.svg" alt="" width="100%" />
+
+<div align="center">
+  <sub>Built by <a href="https://github.com/Y1522">Youssef Sayed (@Y1522)</a> · Live at <a href="https://pingpong-game-gules.vercel.app">pingpong-game-gules.vercel.app</a> · <a href="#top">▲ Top</a></sub>
+</div>

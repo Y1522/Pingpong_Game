@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="203" height="34" viewBox="0 0 203 34" fill="none" role="img" aria-label="GAMEPLAY 60 FPS vs AI">
+  <defs>
+    <linearGradient id="g705577" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#915eff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.82"/>
+    </linearGradient>
+    <clipPath id="cg705577">
+      <rect x="0" y="0" width="203" height="34" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cg705577)">
+    <rect width="203" height="34" fill="#0b1128"/>
+    <rect x="110" y="0" width="93" height="34" fill="#f472b6" fill-opacity="0.16"/><line x1="110" y1="0" x2="110" y2="34" stroke="#f472b6" stroke-opacity="0.32" stroke-width="1"/><text x="156.5" y="21.0" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', ui-monospace, 'Segoe UI', monospace" font-size="11" font-weight="600">60 FPS vs AI</text>
+    <g transform="translate(12, 9.0) scale(0.6667)">
+      <rect x="2" y="7" width="20" height="11" rx="5" stroke="#f472b6" stroke-width="2" fill="none"/><path d="M7 12.5h4M9 10.5v4" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/><circle cx="15.5" cy="11.5" r="1.2" fill="#f472b6"/><circle cx="17.8" cy="13.8" r="1.2" fill="#f472b6"/>
+    </g>
+    <text x="36" y="21.0" fill="#e2e8f0" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.45">GAMEPLAY</text>
+    <rect x="0.75" y="0.75" width="201.5" height="32.5" rx="9.5" stroke="url(#g705577)" stroke-width="1.3"/>
+  </g>
+</svg>
